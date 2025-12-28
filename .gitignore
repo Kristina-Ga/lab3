@@ -1,0 +1,14 @@
+build/ 
+.vs/ 
+*.exe 
+*.o 
+*.out 
+CMakeCache.txt 
+CMakeFiles/ 
+*.pch 
+*.ipch 
+*.iobj 
+*.ipdb 
+Debug/ 
+Release/ 
+x64/ 
